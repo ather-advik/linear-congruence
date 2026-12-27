@@ -1,18 +1,26 @@
 # linear-congruence
 
-Solve ax=b mod m and return all residue classes or an empty set.
+Solve the linear congruence `a x ≡ b (mod m)` and return every solution residue.
 
-Category: Mathematics. 
+## Python API
 
-## Run
+```python
+from linear_congruence import solve
+solutions = solve(a, b, m)
+```
 
-`python -m unittest discover -s tests -v`
+The result is a list of residues in `[0, m)`. If no solution exists, the list is empty. A solution exists exactly when `gcd(a, m)` divides `b`.
 
-From the repository root in PowerShell, run:
+```python
+from linear_congruence import solve
+print(solve(4, 2, 6))  # [2, 5]
+```
+
+The modulus `m` must be positive.
+
+## Tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 py -m unittest discover -s tests -v
 ```
-
-Import the project-specific `solve` function from the package named in its source folder. The test file contains the verified reference input and expected result.
