@@ -2,7 +2,7 @@
 
 Solve ax=b mod m and return all residue classes or an empty set.
 
-Category: Mathematics. Experimental educational software; AI assistance was used.
+Category: Mathematics. 
 
 ## Run
 
